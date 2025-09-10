@@ -112,7 +112,7 @@ export default async function ServicesPage() {
                 </Link>
               </Button>
               <Button asChild size="lg" variant="outline" className="rounded border hover:bg-primary hover:text-white duration-200 border-primary text-primary">
-                <a href="tel:+966554268296">
+                <a href="tel:+9660540858851">
                   <Icons.phone className="w-5 h-5 ml-2" />
                   اتصل الآن
                 </a>

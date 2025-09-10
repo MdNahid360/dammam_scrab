@@ -34,14 +34,14 @@ export default function NotFound() {
           <p className="text-muted-foreground mb-4">أو تواصل معنا مباشرة:</p>
           <div className="flex justify-center gap-4">
             <a
-              href="tel:+966554268296"
+              href="tel:+9660540858851"
               className="flex items-center gap-2 text-primary hover:text-primary/80 transition-colors"
             >
               <Icons.phone className="w-5 h-5" />
-              +996540858851
+              +0545332851
             </a>
             <a
-              href="https://wa.me/966554268296"
+              href="https://wa.me/0545332851"
               className="flex items-center gap-2 text-primary hover:text-primary/80 transition-colors"
             >
               <Icons.whatsapp className="w-5 h-5" />

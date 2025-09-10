@@ -7,8 +7,8 @@ export const socialLinks = {
   pinterest: "#",
   snapchat: "#",
   linkedin: "#",
-  whatsapp: "https://wa.me/996540858851",
-  phone: "tel:+996540858851",
+  whatsapp: "https://wa.me/0545332851",
+  phone: "tel:+0545332851",
 };
 
 export const navigationLinks = [

@@ -123,7 +123,7 @@ export default async function ServiceDetailPage({ params }: ServicePageProps) {
     provider: {
       "@type": "Organization",
       name: "مكيفات سكراب الدمام",
-      telephone: "+966554268296",
+      telephone: "0545332851",
       url: "https://www.dammamskrab.com",
       logo: {
         "@type": "ImageObject",
@@ -234,7 +234,7 @@ export default async function ServiceDetailPage({ params }: ServicePageProps) {
                     <p className="mb-6 opacity-90">تواصل معنا الآن للحصول على تقييم مجاني وأفضل سعر</p>
                     <div className="space-y-3">
                       <Button asChild variant="secondary" className="w-full">
-                        <a href="tel:+966554268296">
+                        <a href="tel:+9660540858851">
                           <Icons.phone className="w-4 h-4 ml-2 text-green-500" />
                           اتصل الآن
                         </a>
@@ -244,7 +244,7 @@ export default async function ServiceDetailPage({ params }: ServicePageProps) {
                         variant="outline"
                         className="w-full bg-transparent border-primary-foreground text-primary-foreground hover:bg-primary-foreground hover:text-primary"
                       >
-                        <a href="https://wa.me/966554268296">
+                        <a href="https://wa.me/0545332851">
                           <Icons.whatsapp className="w-4 h-4 ml-2" />
                           واتساب
                         </a>

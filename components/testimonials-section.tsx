@@ -149,7 +149,7 @@ export function TestimonialsSection() {
               </Link>
             </Button>
             <Button className="rounded  font-bold" asChild size="lg" variant="outline">
-              <Link href="tel:+966554268296">
+              <Link href="tel:+9660540858851">
                 <Icons.phone className="w-4 h-4 ml-2" />
                 احصل على تقييم مجاني
               </Link>

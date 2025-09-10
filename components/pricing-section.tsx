@@ -78,7 +78,7 @@ export function PricingSection() {
           </div>
 
           <Button size="lg" asChild>
-            <a href="tel:+966554268296">
+            <a href="tel:+9660540858851">
               احصل على تقييم مجاني الآن
               <Icons.phone className="w-5 h-5 mr-2" />
             </a>

@@ -117,13 +117,13 @@ export default function ReviewsPage() {
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
               <Button asChild size="lg">
-                <a href="tel:+966554268296">
+                <a href="tel:+9660540858851">
                   <Icons.phone className="w-5 h-5 ml-2" />
                   اتصل الآن للحصول على عرض سعر
                 </a>
               </Button>
               <Button asChild size="lg" variant="outline">
-                <a href="https://wa.me/966554268296">
+                <a href="https://wa.me/0545332851">
                   <Icons.whatsapp className="w-5 h-5 ml-2" />
                   واتساب
                 </a>
